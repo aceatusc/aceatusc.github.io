@@ -1,6 +1,73 @@
 [
     {
         "venue": {
+            "name": "CHI",
+            "full": "ACM Conference on Human Factors in Computing Systems"
+        },
+        "author": [
+            {
+                "given": "Run",
+                "family": "Huang",
+                "id": "run"
+            },
+            {
+                "given": "Anna Katherine",
+                "family": "Zhao",
+                "id": "anna"
+            },
+            {
+                "given": "Sujay",
+                "family": "Maladi",
+                "id": "sujay"
+            },
+            {
+                "given": "Angel Hsing-Chi",
+                "family": "Hwang"
+            },
+            {
+                "given": "Souti",
+                "family": "Chattopadhyay",
+                "id": "rini"
+            }
+        ],
+        "title": "Reading Between the Lines: Enriching Transcripts with Audiovisual Cues for Think-Aloud Analysis",
+        "year": 2027,
+        "URL": "https://arxiv.org/abs/2612.10431",
+        "abstract": "Think-aloud recordings capture rich audiovisual context but are inefficient to analyze; transcripts streamline analysis yet strip away much of that context. To combine their complementary strengths, we explore encoding audiovisual information visually within the transcript. Interviews with eight experts in qualitative analysis and a survey of 36 researchers informed which audiovisual signals to encode and how. Building on these findings, we developed Qayak, a usability analysis tool that conveys vocal delivery and pacing through inline typography and summarizes onscreen activity in a synchronized user journey. A within-subjects usability study (N=14) found that Qayak helped researchers recognize noteworthy moments during initial analysis, retrieve relevant evidence when revisiting recordings, and reconstruct context across time and modalities. The cues guided researchers' attention without dictating their judgment. Our findings illustrate how computational tools can support qualitative analysis by making audiovisual evidence easier to notice, examine, and revisit while leaving interpretation to researchers."
+    },
+    {
+        "venue": {
+            "name": "CHI",
+            "full": "ACM Conference on Human Factors in Computing Systems"
+        },
+        "author": [
+            {
+                "given": "Zeinabsadat",
+                "family": "Saghi",
+                "id": "athena"
+            },
+            {
+                "given": "Sanidhya",
+                "family": "Sanidhya"
+            },
+            {
+                "given": "Haocong",
+                "family": "Jiang",
+                "id": "allen"
+            },
+            {
+                "given": "Souti",
+                "family": "Chattopadhyay",
+                "id": "rini"
+            }
+        ],
+        "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+        "year": 2027,
+        "URL": "#",
+        "abstract": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers’ decisions. We present Athena, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. Athena represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving writers time to resolve them. In an exploratory study, 14 participants drafting research proposals used nudges to revisit earlier ideas and examine decisions. Participants read 72% of 265 nudges and acted on 73% of these; 92 of 140 acted-on nudges were associated with an observable revision in reasoning. Responses varied by gap type and writing stage; some reconsideration left drafts unchanged. The findings suggest that comparing writers’ expressed thoughts with their activity can reveal opportunities for reflection that draft-based feedback may miss."
+    },
+    {
+        "venue": {
             "name": "IUI",
             "full": "ACM Conference on Intelligent User Interfaces"
         },
