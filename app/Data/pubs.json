@@ -85,7 +85,7 @@
         ],
         "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
         "year": 2027,
-        "URL": "#",
+        "URL": "https://arxiv.org/abs/2612.27601",
         "abstract": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers’ decisions. We present Athena, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. Athena represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving writers time to resolve them. In an exploratory study, 14 participants drafting research proposals used nudges to revisit earlier ideas and examine decisions. Participants read 72% of 265 nudges and acted on 73% of these; 92 of 140 acted-on nudges were associated with an observable revision in reasoning. Responses varied by gap type and writing stage; some reconsideration left drafts unchanged. The findings suggest that comparing writers’ expressed thoughts with their activity can reveal opportunities for reflection that draft-based feedback may miss."
     },
     {
