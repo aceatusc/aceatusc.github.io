@@ -1,6 +1,14 @@
 [
     {
-        "date": "Dec '27",
+        "date": "Dec '26",
+        "content": "One paper got accepted to ICSE '27! 🎉",
+        "people": [
+            "athena"
+        ],
+        "highlight": "ICSE"
+    },
+    {
+        "date": "Dec '26",
         "content": "Two papers got accepted to CHI '27! 🙌",
         "people": [
             "run",

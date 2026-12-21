@@ -1,6 +1,28 @@
 [
     {
         "venue": {
+            "name": "ICSE",
+            "full": "IEEE/ACM International Conference on Software Engineering"
+        },
+        "author": [
+            {
+                "given": "Zeinabsadat",
+                "family": "Saghi",
+                "id": "athena"
+            },
+            {
+                "given": "Souti",
+                "family": "Chattopadhyay",
+                "id": "rini"
+            }
+        ],
+        "title": "\"Do as I Say, Not as I Code?\" How Developers' Mental Models of AI Diverge From Their Practice",
+        "year": 2027,
+        "URL": "#",
+        "abstract": "Developers increasingly write code alongside AI, yet how their beliefs about the collaboration relate to their actual behavior is not well understood. We conducted an observational study of 20 developers, each completing an algorithmic and a system-design task with GitHub Copilot while thinking aloud, followed by a retrospective interview. We find developers hold an instrumental mental model, treating the AI as an implementer of ideas they have already formed. Yet their behavior diverges: exploratory engagement is front-loaded early, giving way to delegation at precisely the phases where core creative decisions are made. Placing each stated model against its behavioral timeline, we identify five patterns of misalignment across 15 of 20 participants. The two involving handover without oversight are associated with more lines of code, lower maintainability, and higher complexity. These patterns are exploratory, and further studies with larger samples are needed to test them."
+    },
+    {
+        "venue": {
             "name": "CHI",
             "full": "ACM Conference on Human Factors in Computing Systems"
         },

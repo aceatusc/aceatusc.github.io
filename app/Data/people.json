@@ -157,7 +157,7 @@
     "role": "an Undergraduate Researcher",
     "image": "/profile/agastya.png",
     "link": "https://www.linkedin.com/in/agastya-bassi/",
-    "alumni": false,
+    "alumni": true,
     "id": "agastya",
     "bio": "at USC.",
     "links": [
